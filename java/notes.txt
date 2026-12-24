@@ -1,0 +1,6 @@
+software testing is process of finding defects in a software
+the goal is to release quality software to client/customer
+
+Selenium is web based automation tool/library
+
+Selenium is collection of multiple component (IDE, WebDriver, grid)
