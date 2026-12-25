@@ -1,0 +1,28 @@
+software testing is process of finding defects in a software
+the goal is to release quality software to client/customer
+
+Selenium is web based automation tool/library
+
+Selenium is collection of multiple component (IDE, WebDriver, grid)
+
+OOPS
+class, object, 
+polymorphism , inheritance, abstraction, encapsulation
+
+
+java 
+-platform independent, case sensitive
+
+component 
+JDK Compile .java files into .class files
+
+,JRE, JRE provides everything needed to run Java applications.
+
+JVM JVM is the engine that actually executes Java bytecode.
+
+
+Java Project
+A Java Project is the entire application or workspace that contains all the files needed for your program.
+
+Java Package
+A package is simply a folder inside the project that organizes related Java classes.
