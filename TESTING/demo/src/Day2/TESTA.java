@@ -13,5 +13,22 @@ public class TESTA {
         final int yo = 99;
         // yo = 3;
 
+        // ternary operators ? :
+
+        // var= exp ? expressionIfTrue : expressionIfFalse
+
+        int no = 10, yes = 100;
+        int aye = (no > yes) ? 0 : 1;
+
+        System.out.println(aye);
+
+        int intA = 5, intB = 9;
+
+        intA = intB + intA;
+        intB = intA - intB;
+        intA = intA - intB;
+
+        System.out.println(intA + " " + intB);
+
     }
 }

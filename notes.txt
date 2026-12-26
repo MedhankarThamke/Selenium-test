@@ -26,3 +26,36 @@ A Java Project is the entire application or workspace that contains all the file
 
 Java Package
 A package is simply a folder inside the project that organizes related Java classes.
+
+
+Naming convention
+-class name should start with uppercase, underscore allowed, special character not allower cannot start with number can contain number
+
+data types
+primitive,non-primitive
+
+Primitive Data Types
+Primitive data types are built into Java. They store the actual value directly.
+
+Non-Primitive Data Types
+Non-primitive data types are objects. They store a reference (memory address) to the actual object.
+
+
+Statically Typed Language
+In a statically typed language, the type of a variable is checked at compile time. You usually declare the type before using the variable.
+
+
+Dynamically Typed Language
+In a dynamically typed language, the type is determined at runtime. You don't need to explicitly declare the variable's type.reference
+
+
+operators + -
+operands a b 
+a+b
+
+a++ post increment  (a value is assigned/used and then a value is incremented)
+++a pre increment
+
+ternary operators ? :
+
+var= exp ? result1:result2
