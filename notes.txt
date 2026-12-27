@@ -59,3 +59,26 @@ a++ post increment  (a value is assigned/used and then a value is incremented)
 ternary operators ? :
 
 var= exp ? result1:result2
+
+
+control statement
+conditional,looping and jumping statement
+
+
+switch(variable){
+    case value1:what to do;
+    case value2:what to do;
+    case value3:what to do;
+}
+
+looping/iterative
+
+An array is a data structure that stores a collection of elements (usually of the same type and memory size) in a contiguous block of memory, where each item is accessed by an index (position).
+
+single dimensional array
+multi dimensional array
+
+
+An enhanced for loop (also called a for-each loop) in Java is a 
+simplified loop used to iterate sequentially through arrays and 
+collections without manually managing an index variable or loop bounds
