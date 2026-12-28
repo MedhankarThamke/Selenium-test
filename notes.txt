@@ -82,3 +82,12 @@ multi dimensional array
 An enhanced for loop (also called a for-each loop) in Java is a 
 simplified loop used to iterate sequentially through arrays and 
 collections without manually managing an index variable or loop bounds
+
+
+-----
+taking input from user
+Scanner sc = new Scanner(System.in);
+int takeInt = sc.nextInt();
+
+System.out.println(takeInt);
+sc.close();
