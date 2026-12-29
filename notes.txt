@@ -100,3 +100,25 @@ Uses the String Pool.
 "String s = new String(""sadasd"");"
 Creates a new object in the heap.
 Always creates a new String object, even if the same text already exists.
+
+--------------
+
+String is immutable
+StringBuilder
+- Faster
+- Not thread-safe
+StringBuffer
+- Slower
+- Thread-safe
+
+
+String interview qs 
+
+== and equals() diff
+a. == compare the address reference and equals() compares the content inside of it
+
+String Literal vs new String()
+String s = "welcome"; checks the string pool if it exist no new object is created 
+but if not exists then new object is created 
+
+whereas new String() always creates the new object

@@ -55,5 +55,13 @@ public class TESTA {
         String[] s11 = s10.split("@");
         System.out.println(s11[0]);
 
+        // .toCharArray() convert
+        String s12 = "Medhanakar";
+        char[] s13 = s12.toCharArray();
+
+        for (char i : s13) {
+            System.out.print(i + " ");
+        }
+
     }
 }
