@@ -91,3 +91,12 @@ int takeInt = sc.nextInt();
 
 System.out.println(takeInt);
 sc.close();
+
+
+"String s = ""sadasd"";"	
+Uses the String Pool.	
+"If ""sadasd"" already exists, it reuses it."	
+
+"String s = new String(""sadasd"");"
+Creates a new object in the heap.
+Always creates a new String object, even if the same text already exists.
