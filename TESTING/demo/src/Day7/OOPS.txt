@@ -1,0 +1,6 @@
+OOPS
+class, object, polymorphism, encapsulation, inheritance and abstraction
+
+-class is blueprint of an object, it tell what variables and method does the object have
+collection of attribute and behaviour
+-an object is an instance of a class that represents a real-world entity in memory
