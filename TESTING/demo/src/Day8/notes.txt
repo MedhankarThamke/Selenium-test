@@ -1,0 +1,5 @@
+methods
+block or group of statement which performs some repetitive tasks.
+
+constructor is used for setting initial values for their attributes
+default(no parameters) and parameterised constructor
